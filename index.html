@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Red Court 6.0 — Basketball Analytics</title>
+<meta name="theme-color" content="#100d13"><meta name="description" content="Independent basketball analytics, matchup predictions, player profiles and strategy exploration.">
+<link rel="icon" href="/static/icon.svg" type="image/svg+xml"><link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+<div class="shell">
+<aside id="sidebar">
+<a class="brand" href="#match"><span class="brand-icon" aria-hidden="true"><img src="/static/icon.svg" alt=""></span><span><strong>RED COURT<span class="brand-dot">.</span></strong><small>BASKETBALL ANALYTICS</small></span></a>
+<nav aria-label="Main navigation">
+<button data-page="match" class="active"><span>◈</span>Match Center</button>
+<button data-page="lineups"><span>▦</span>Lineup Lab</button>
+<button data-page="players"><span>◉</span>Player Profiles</button>
+<button data-page="current"><span>⌁</span>Current Player Data</button>
+<button data-page="directory"><span>▤</span>NBA Directory & Games</button>
+<button data-page="strategy"><span>◎</span>Strategy Lab</button>
+<button data-page="models"><span>▥</span>Model Performance</button>
+<button data-page="about"><span>ⓘ</span>About</button>
+</nav>
+<div class="sidebar-foot">
+  <label><input id="photos" type="checkbox" checked> Show online logos & photos</label>
+  <label><input id="motion" type="checkbox" checked> Enable animations</label>
+  <div class="data-label"><i></i>Model data snapshot<br><strong id="cutoff">Loading…</strong></div>
+</div>
+</aside>
+<div class="maincolumn">
+<header class="topbar"><div class="mobile-brand"><img src="/static/icon.svg" alt=""> RED COURT<span>.</span></div><div class="crumb" id="crumb">Match Center</div><div class="top-end"><span class="version">6.0</span><button class="menu-button" id="menu-toggle" type="button" aria-expanded="false" aria-controls="sidebar">Menu</button></div></header>
+<main id="main" tabindex="-1">
+<div id="view"><div class="loading"><span class="spinner"></span> Loading basketball models and datasets…</div></div>
+<footer>Red Court is an independent academic project. Historical estimates are not guarantees. Player photos and team marks belong to their respective rights holders.</footer>
+</main>
+</div>
+</div>
+<noscript>Enable JavaScript to use Red Court's interactive analytics.</noscript>
+</body>
+</html>
