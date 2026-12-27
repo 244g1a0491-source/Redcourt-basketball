@@ -1,0 +1,25 @@
+.fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60}
+.wipe{position:fixed;inset:0 -20%;pointer-events:none;z-index:55;background:linear-gradient(100deg,#c32139,#7c0f1f 60%,#17191f);transform:translateX(130%) skewX(-12deg)}
+.no-motion .fx,.no-motion .wipe{display:none}
+body:not(.no-motion) .home-hero{animation:drift 14s ease-in-out infinite alternate}
+body:not(.no-motion) .home-hero:after{content:"";position:absolute;top:-60%;bottom:-60%;width:22%;background:linear-gradient(90deg,transparent,#ff6b7d40,transparent);animation:sweep 4.5s ease-in-out infinite;pointer-events:none}
+body:not(.no-motion) .hero-content>*{animation:rise .9s cubic-bezier(.16,1,.3,1) both}
+.hero-content>:nth-child(2){animation-delay:.1s!important}.hero-content>:nth-child(3){animation-delay:.2s!important}.hero-content>:nth-child(4){animation-delay:.3s!important}
+body:not(.no-motion) .hero-link{display:inline-block;animation:rise .9s .3s both,pulse 2s 1.2s infinite}
+body:not(.no-motion) .panel,body:not(.no-motion) .player-card{transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out,box-shadow .3s}
+body:not(.no-motion) .panel:hover,body:not(.no-motion) .player-card:hover{box-shadow:0 18px 44px #c3213933}
+body:not(.no-motion) .versus{animation:beat 1.6s ease-in-out infinite}
+body:not(.no-motion) .team-logo{animation:float 3s ease-in-out infinite}
+body:not(.no-motion) .away .team-logo{animation-delay:-1.5s}
+body:not(.no-motion) .fill,body:not(.no-motion) .prob-bar span{transform-origin:left;animation:grow 1.3s cubic-bezier(.2,1.25,.35,1) both}
+body:not(.no-motion) .result{animation:slam .8s cubic-bezier(.2,1.5,.4,1) both}
+body:not(.no-motion) .spinner{border:0;width:22px;height:22px;background:radial-gradient(circle,#ff9a3c,#c95a10);border-radius:50%;animation:dribble .55s cubic-bezier(.5,0,1,.5) infinite alternate}
+@keyframes drift{to{background-position:center,center 68%}}
+@keyframes sweep{0%{left:-40%;transform:rotate(18deg)}70%,100%{left:130%;transform:rotate(18deg)}}
+@keyframes rise{from{opacity:0;translate:-40px 20px;filter:blur(8px)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #ff5369aa}80%,100%{box-shadow:0 0 0 16px #ff536900}}
+@keyframes beat{50%{scale:1.3}}
+@keyframes float{50%{translate:0 -8px}}
+@keyframes grow{from{scale:0 1}}
+@keyframes slam{from{opacity:0;scale:1.25;filter:blur(8px)}}
+@keyframes dribble{to{translate:0 -16px}}
